@@ -60,18 +60,6 @@ android_app_import {
 }
 
 android_app_import {
-    name: "aptxals",
-    owner: "qcom",
-    apk: "proprietary/system_ext/priv-app/aptxals/aptxals.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-    privileged: true,
-    system_ext_specific: true,
-}
-
-android_app_import {
     name: "aptxui",
     owner: "qcom",
     apk: "proprietary/system_ext/priv-app/aptxui/aptxui.apk",
